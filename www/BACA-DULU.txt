@@ -1,0 +1,30 @@
+AUDIVRA
+
+MEMASANG DI HOSTING
+1. Unggah semua isi ZIP ini, termasuk folder "aset", ke folder utama situs.
+2. Pastikan index.html ada di bagian paling luar, bukan di dalam folder lain.
+3. Buka lewat alamat https:// supaya bisa dipasang ke layar utama dan jalan offline.
+
+MENJADIKAN APK
+Pakai ZIP ini di pembuat APK dari HTML, dengan index.html sebagai halaman awal.
+
+MODE FOUNDER
+Profil > Info pembuat > Masuk sebagai founder. Kodenya tidak ditulis di sini.
+
+LAGU BAWAAN
+Supaya lagu langsung ada saat aplikasi dibuka: mode founder > Pengaturan > Founder >
+Buat aplikasi berisi lagu, lalu pilih ZIP ini. Pakai hasilnya, AUDIVRA-musik.zip.
+
+INFO PEMBUAT
+1. Masuk mode founder, buka Info pembuat, isi datanya, lalu Simpan info.
+2. Ketuk "Simpan file info untuk dibagikan".
+3. Ganti file info-pembuat.js di ZIP ini dengan file hasilnya, lalu buat ulang aplikasinya.
+
+CATATAN
+- Asisten AI berjalan dalam mode ringkas. Untuk obrolan bebas, pasang server AI sendiri.
+- Lirik otomatis memerlukan internet (LRCLIB).
+- Lagu tersimpan di perangkat masing-masing pemakai.
+
+LISENSI KOMPONEN
+JSZip (MIT), mp4-muxer (MIT), model MediaPipe Selfie Segmentation (Apache 2.0),
+huruf Bricolage Grotesque dan Instrument Sans (SIL OFL 1.1).

@@ -1,0 +1,37 @@
+{
+ "name": "AUDIVRA",
+ "short_name": "AUDIVRA",
+ "description": "Pemutar lagu pribadi dengan lirik berjalan",
+ "lang": "id",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0e0d0c",
+ "theme_color": "#0e0d0c",
+ "icons": [
+  {
+   "src": "aset/ikon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "aset/ikon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "aset/ikon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "aset/ikon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Audivra",
+  "packageName": "com.web2apk.audivrak03b",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": []
 }
